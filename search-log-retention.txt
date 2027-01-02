@@ -1,0 +1,1 @@
+Search logs are kept for 90 days. Before: 30 days.
