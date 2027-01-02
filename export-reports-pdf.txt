@@ -1,0 +1,2 @@
+Reports can be exported as a PDF.
+The PDF keeps the chart, the table and the date range.
