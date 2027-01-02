@@ -1,0 +1,1 @@
+The month filter now includes the last day of the month.
